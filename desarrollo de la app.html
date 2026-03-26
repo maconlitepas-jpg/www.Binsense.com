@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binsense - Desarrollo y Enlaces</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --verde-bosque: #2d5a27;
+            --verde-hoja: #78a84b;
+            --tierra: #f4f1ea;
+            --marron: #5d4037;
+            --blanco: #ffffff;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--tierra);
+            color: var(--marron);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--verde-bosque);
+            color: var(--blanco);
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Estilos para la barra de navegación */
+        .nav-bar {
+            background-color: var(--verde-bosque);
+            padding: 0.8rem 1rem;
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.2);
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .nav-bar a {
+            color: var(--blanco);
+            text-decoration: none;
+            margin: 0 1rem;
+            font-weight: 500;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: background-color 0.3s;
+        }
+
+        .nav-bar a:hover {
+            background-color: var(--verde-hoja);
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+
+        h2 { color: var(--verde-bosque); text-align: center; }
+        h3 { color: var(--verde-hoja); }
+
+        .historia-box {
+            background: var(--blanco);
+            padding: 2rem;
+            border-radius: 20px;
+            margin-bottom: 2rem;
+            border-bottom: 5px solid var(--verde-hoja);
+        }
+
+        /* Nueva imagen adicional debajo de la historia */
+        .imagen-adicional {
+            margin: 1.5rem 0 1rem 0;
+            text-align: center;
+        }
+
+        .imagen-adicional img {
+            max-width: 50%;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .imagen-adicional p {
+            font-size: 0.85rem;
+            margin-top: 8px;
+            font-weight: 500;
+            color: var(--verde-bosque);
+        }
+
+        /* GALERÍA DE IMÁGENES */
+        .image-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            margin: 2rem 0;
+        }
+
+        .image-card {
+            background: var(--blanco);
+            padding: 10px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            background-color: #d1d1d1; /* Color de respaldo */
+        }
+
+        .image-caption {
+            font-size: 0.85rem;
+            margin-top: 10px;
+            font-weight: 600;
+            color: var(--verde-bosque);
+        }
+
+        /* SECCIÓN DE BOTONES FINALES */
+        .cta-section {
+            background-color: var(--verde-bosque);
+            color: var(--blanco);
+            padding: 3rem 1rem;
+            border-radius: 25px;
+            text-align: center;
+            margin-top: 3rem;
+        }
+
+        .btn-container {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            align-items: center;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 80%;
+            max-width: 350px;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+
+        .btn-app {
+            background-color: var(--verde-hoja);
+            color: var(--blanco);
+        }
+
+        .btn-github {
+            background-color: transparent;
+            color: var(--blanco);
+            border: 2px solid var(--blanco);
+        }
+
+        .btn:hover {
+            transform: scale(1.05);
+        }
+
+        footer {
+            text-align: center;
+            padding: 3rem;
+            font-size: 0.9rem;
+            color: var(--verde-bosque);
+        }
+
+        @media (max-width: 600px) {
+            .image-grid { grid-template-columns: 1fr; }
+            .nav-bar a { display: inline-block; margin: 0.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>BINSENSE: El Desarrollo</h1>
+        <p>Innovación verde creada por un grupo de servicios informaticos</p>
+    </header>
+
+    <!-- BARRA DE NAVEGACIÓN AGREGADA -->
+    <div class="nav-bar">
+        <a href="inicio.html">🏠 Inicio</a>
+        <a href="desarrollo de la app.html">Historia y Desarrollo</a>
+    </div>
+
+    <div class="container">
+        
+        <section class="historia-box">
+            <h2>De la idea a la realidad</h2>
+            <p>El origen de Binsense fue ambicioso: intentamos iniciar con <strong>Python 3.14</strong>, pero las limitaciones técnicas y la inestabilidad de las librerías nos obligaron a cambiar de rumbo. Finalmente, logramos la estabilidad perfecta desarrollando con <strong>Python 3.10</strong>.</p>
+            
+            <p>Además, aunque Visual Studio Code es una gran herramienta, en este proyecto no lograba funcionar como esperábamos. Tras buscar una IA que ayudara en el proceso, encontramos <strong>Kiro</strong>. Esta plataforma superó a Visual Code al traer una IA integrada que fue fundamental para que Binsense funcionara correctamente.</p>
+            
+            <!-- ZONA AGREGADA: Imagen adicional -->
+            <div class="imagen-adicional">
+                <img src="channels4_profile.jpg" alt="Imagen adicional del proceso">
+                <p>KIRO</p>
+            </div>
+            <!-- FIN DE LA ZONA AGREGADA -->
+        </section>
+
+        <h3>Galería del Proceso</h3>
+        <div class="image-grid">
+            <div class="image-card">
+                <img src="WIN_20260314_14_11_37_Pro.jpg" alt="Python 3.10 Setup">
+                <p class="image-caption">Entrenamiento</p>
+            </div>
+            <div class="image-card">
+                <img src="WIN_20260314_14_13_37_Pro.jpg" alt="Kiro IDE">
+                <p class="image-caption">Entrenamiento fase 2</p>
+            </div>
+            <div class="image-card">
+                <img src="WIN_20260314_14_13_47_Pro.jpg" alt="Model Training">
+                <p class="image-caption">Entrenamiento con papel</p>
+            </div>
+            <div class="image-card">
+                <img src="WIN_20260314_14_13_49_Pro.jpg" alt="Final Testing">
+                <p class="image-caption">Pruebas finales con cámara con humano</p>
+            </div>
+        </div>
+
+        <section class="cta-section">
+            <h2>¡Es hora de actuar!</h2>
+            <p>Explora el proyecto terminado o revisa las entrañas del código.</p>
+            
+            <div class="btn-container">
+                <a href="https://binsense-7lod2ltxjhxe97ax9yhlw5.streamlit.app/" class="btn btn-app">Ve y prueba Binsense</a>
+                
+                <a href="https://github.com/maconlitepas-jpg/Binsense../tree/main" class="btn btn-github">Ir al repositorio de GitHub</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Binsense Project &copy; 2026 | Desarrollado con Python y Kiro</p>
+    </footer>
+
+</body>
+</html>
